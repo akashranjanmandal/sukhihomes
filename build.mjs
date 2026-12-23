@@ -9,7 +9,8 @@ import { pages, of } from './src/pages.mjs';
 import { credits } from './content/credits.mjs';
 import { indexPage, dprPage, homesPage, creditsPage, detailPage, guidesPage, esc, srcset } from './src/template.mjs';
 const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8'), out = new URL('./dist/', import.meta.url);
-const put = (f, s) => fs.writeFileSync(new URL(f, out), s);
+// Netlify links to /page rather than /page.html, so full addresses (canonical, sitemap, search data) use the same form.
+const put = (f, s) => fs.writeFileSync(new URL(f, out), s.replaceAll(new RegExp(c.siteUrl.replace(/\/$/, '').replace(/\./g, '\\.') + '/([a-z-]+)\\.html', 'g'), c.siteUrl.replace(/\/$/, '') + '/$1'));
 fs.mkdirSync(out, { recursive: true }); fs.cpSync(new URL('./assets/img/', import.meta.url), new URL('img/', out), { recursive: true });
 
 const css = read('./src/styles.css').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '');

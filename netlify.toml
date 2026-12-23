@@ -4,7 +4,3 @@
 
 [build.environment]
   NODE_VERSION = "22"
-
-# Keep links as written, so they match the sitemap and canonical addresses.
-[build.processing.html]
-  pretty_urls = false

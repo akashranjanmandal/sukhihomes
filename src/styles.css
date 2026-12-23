@@ -76,10 +76,11 @@ input[type=range]{width:100%;height:3rem;margin:.2rem 0 0;accent-color:var(--gre
 /* footer */
 .ft{background:var(--ink);color:#fff;padding-block:clamp(3rem,5vw,4.5rem) 6.5rem}.ft .wrap{display:grid;gap:2.5rem}.ft h2 a{display:inline-flex;align-items:center;min-height:3rem;text-decoration:none}.ft h2{font-size:1rem;letter-spacing:0;margin-bottom:.6rem}.ft :is(p,li,address){color:#bcc2bd;font-style:normal;font-size:1rem}.ft li a{display:inline-flex;align-items:center;min-height:3rem;text-decoration:none}.ft li a:hover{color:#fff;text-decoration:underline}.ft .areas li{padding:.2rem 0}.ft .logo{color:#fff}.ft .end a{display:inline-flex;align-items:center;min-height:3rem;margin-left:.75rem}.ft .end{border-top:1px solid #353a36;padding-top:1.5rem;font-size:.9375rem;max-width:none}
 .qb{position:fixed;inset:auto 0 0;z-index:19;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}.qb a{display:grid;justify-items:center;align-content:center;gap:.15rem;min-height:3.9rem;font-weight:600;font-size:.875rem;text-decoration:none}.qb svg{width:1.35rem;height:1.35rem}.qb a:last-child{background:var(--green);color:#fff}
+body:has(#nl-badge-frame) .qb{padding-bottom:3.75rem}body:has(#nl-badge-frame) .ft{padding-bottom:10rem}
 .menu{position:fixed;inset:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;padding:0;background:#fff;color:var(--ink)}.menu .bar{display:flex;align-items:center;justify-content:space-between;height:4.75rem;padding-inline:var(--pad);border-bottom:1px solid var(--line)}.menu nav{padding:1rem var(--pad)}.menu nav a{display:flex;align-items:center;min-height:3.75rem;font-size:1.5rem;font-weight:600;letter-spacing:-.02em;text-decoration:none;border-bottom:1px solid var(--line)}
 
 @media(min-width:48rem){
- .qb{display:none}.ft{padding-bottom:2.5rem}.facts ul{grid-template-columns:repeat(4,1fr)}
+ .qb{display:none}.ft,body:has(#nl-badge-frame) .ft{padding-bottom:2.5rem}.facts ul{grid-template-columns:repeat(4,1fr)}
  .duo{grid-template-columns:1fr 1fr;gap:2rem}.band ul{grid-template-columns:1fr 1fr}.cred li{grid-template-columns:1.6fr 1.2fr 1fr;align-items:center;gap:1.5rem}
  .head.two{grid-template-columns:1fr 1fr;align-items:end;gap:3rem}
  .svc{grid-template-columns:1fr 1fr;gap:3rem 2rem}.site ul{grid-template-columns:1fr 1fr;gap:1.75rem 2.5rem}
