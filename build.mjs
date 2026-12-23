@@ -71,6 +71,9 @@ for (const p of pages) {
 put('guides.html', page({ base: '', path: '/guides.html', share: 'share.jpg', hero: '', body: guidesPage(c), title: `Building Cost, Contract and DPR Guides | ${name}`, desc: `Practical guides from ${name}: house construction cost in ${city}, turnkey contracts, building documents, DPR contents and a monsoon checklist for homes.`,
   graph: [business, site, crumbs([['Home', '/'], ['Guides', '/guides.html']]), { '@type': 'ItemList', itemListElement: of('guide').map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.nav, url: U + '/' + p.file })) }] }));
 
+// Demo CRM at /admin: made-up leads only, kept in the visitor's browser. Not linked from the site and not indexed.
+fs.mkdirSync(new URL('admin/', out), { recursive: true }); put('admin/index.html', read('./src/admin.html'));
+
 put('favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="#0b5a3c" d="M0 0h32v32H0z"/><path fill="#fff" d="M7 25V13l9-6 9 6v12h-6v-7h-6v7z"/></svg>');
 put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${U}/sitemap.xml\n`);
 put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>

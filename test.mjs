@@ -19,4 +19,5 @@ for (const f of files) { const h = fs.readFileSync('dist/' + f, 'utf8'), live = 
   for (const x of [title, desc]) { assert(!seen.has(x), f + ' repeats: ' + x); seen.add(x); }
   assert(title.length <= 66, f + ' title is ' + title.length); assert(desc.length <= 165, f + ' description is ' + desc.length);
   if (f !== 'photo-credits.html') assert(words > 300, f + ' has only ' + words + ' words'); console.log(String(words).padStart(5), 'words ', f); }
+const admin = fs.readFileSync('dist/admin/index.html', 'utf8'); assert(admin.includes('noindex')); assert(!banned.test(admin)); assert(!fs.readFileSync('dist/sitemap.xml', 'utf8').includes('admin')); new Function(admin.match(/<script>([\s\S]*)<\/script>/)[1]);
 console.log('all checks passed');

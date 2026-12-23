@@ -13,6 +13,10 @@ Static site, no runtime dependencies. 18 pages: home, two service hubs, eight se
 | Calculator rates | `src/boq.js` |
 | Layout and styles | `src/template.mjs`, `src/styles.css` |
 
+## Admin demo
+
+`/admin` (`src/admin.html`) is a demo CRM with made-up Justdial and website leads. It has no login and no database: changes stay in the browser and reset each day. Do not put real leads in it. Real use needs a login, a database and a Justdial connection.
+
 ## Photos
 
 `./add-photo.sh photo.jpg name` resizes a photo into `assets/img` and prints the width and height to use. Give it originals at least 1600 px wide.
