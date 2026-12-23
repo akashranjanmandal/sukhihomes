@@ -23,4 +23,4 @@ Current photos are illustrative, not Sukhi Homes projects. Some are CC BY and mu
 
 Fill in every `null` in `site.config.mjs`, confirm the calculator rates and the promises in `content/copy.mjs` and `content/dpr.mjs`, and replace the photos with your own.
 
-`dist/` is generated and not in the repository: run `node build.mjs` after cloning.
+`dist/` is generated and not in the repository. Netlify builds it on every push to `main` (see `netlify.toml`), and the live site is https://sukhihomesweb.netlify.app.
