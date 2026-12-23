@@ -3,6 +3,7 @@
 export default {
   name: 'Sukhi Homes',
   siteUrl: 'https://www.sukhihomes.example', // TODO real domain: canonical, sitemap and share images use it
+  updated: '2026-12-23', // shown on the guides; change it when you revise them
   city: 'Bengaluru', region: 'Karnataka', country: 'IN',
   geo: { lat: 12.9716, lng: 77.5946 }, coords: '12.97° N, 77.59° E',
   street: null,          // '12, 3rd Cross, ...'

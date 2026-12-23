@@ -42,3 +42,8 @@ $('#visit')?.addEventListener('submit', async e => {
   else m.textContent = 'Nothing was sent. Online requests are not connected yet.';
 });
 
+
+/* Escape hides an open header submenu */
+const top_ = $('.hd .nav');
+top_.addEventListener('keydown', e => { if (e.key === 'Escape') top_.classList.add('shut'); });
+['mouseleave', 'focusout', 'mouseenter'].forEach(n => top_.addEventListener(n, () => top_.classList.remove('shut')));

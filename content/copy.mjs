@@ -25,3 +25,9 @@ export const faqs = [
   { q: 'What if steel or cement prices rise during construction?', a: 'That is our risk. The contract price is fixed against the signed drawings and BOQ. It changes only if you change the design or specification, and we get your signature on the new price first.' },
   { q: 'How do you keep a house dry through the monsoon?', a: 'Terraces and bathrooms slope towards drains, window sills have a drip groove, and wet areas are flooded for 72 hours and checked from the room below. We return after the first monsoon to inspect the terrace, windows and outer walls.' },
 ];
+export const homeFaqs = [
+  { q: 'What does Sukhi Homes do?', a: 'Two kinds of work. We carry out surveys and prepare Detailed Project Reports for roads, water, land and building projects. We also design and build homes, including interiors, kitchens and outdoor areas.' },
+  { q: 'Does a private house need a DPR?', a: 'Usually not. A family home needs a plot survey, a soil test, drawings and a measured Bill of Quantities. A DPR is for projects that a department, board or lender has to approve.' },
+  { q: 'What should I bring to the first meeting?', a: 'For a house, bring the sale deed, khata, site dimensions and a rough list of rooms. For a survey or DPR, bring the location, the purpose and the terms of reference if you have them.' },
+  { q: 'Can I hire you for only one part of the work?', a: 'Yes. You can ask for a land survey alone, or for interiors alone. Tell us where your project stands and we will quote for that part.' },
+];
